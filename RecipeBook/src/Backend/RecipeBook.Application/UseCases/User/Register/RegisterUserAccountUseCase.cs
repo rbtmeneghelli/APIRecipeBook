@@ -1,0 +1,12 @@
+﻿using RecipeBook.Communication.Requests;
+
+namespace RecipeBook.Application.UseCases.User.Register;
+
+public class RegisterUserAccountUseCase
+{
+    public void Execute(RequestRegisterUserAccount request)
+    {
+        var validator = new RegisterUserAccountValidator();
+        var result = validator.Validate(request);
+    }
+}

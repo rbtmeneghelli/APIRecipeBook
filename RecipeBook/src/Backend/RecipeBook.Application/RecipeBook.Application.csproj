@@ -6,4 +6,14 @@
     <Nullable>enable</Nullable>
   </PropertyGroup>
 
+  <ItemGroup>
+    <ProjectReference Include="..\..\Shared\RecipeBook.Communication\RecipeBook.Communication.csproj" />
+    <ProjectReference Include="..\..\Shared\RecipeBook.Exception\RecipeBook.Exception.csproj" />
+    <ProjectReference Include="..\RecipeBook.Domain\RecipeBook.Domain.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="FluentValidation" Version="12.2.0" />
+  </ItemGroup>
+
 </Project>
