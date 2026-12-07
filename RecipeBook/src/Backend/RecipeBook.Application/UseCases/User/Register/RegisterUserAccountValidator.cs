@@ -1,5 +1,6 @@
 ﻿using FluentValidation;
 using RecipeBook.Communication.Requests;
+using RecipeBook.Exception;
 
 namespace RecipeBook.Application.UseCases.User.Register;
 
@@ -9,11 +10,11 @@ public class RegisterUserAccountValidator : AbstractValidator<RequestRegisterUse
     {
         RuleFor(user => user.Name)
         .NotEmpty()
-        .WithMessage("O nome não pode ser vazio");
+        .WithMessage(ResourceMessagesException.VALIDATION_NAME_REQUIRED);
 
         RuleFor(user => user.Email)
         .NotEmpty()
-        .WithMessage("O email não pode ser vazio");
+        .WithMessage(ResourceMessagesException.VALIDATION_EMAIL_REQUIRED);
 
         RuleFor(user => user.Name)
         .NotEmpty()
