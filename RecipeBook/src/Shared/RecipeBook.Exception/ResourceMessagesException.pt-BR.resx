@@ -120,7 +120,13 @@
   <data name="VALIDATION_EMAIL_REQUIRED" xml:space="preserve">
     <value>Email é obrigatório</value>
   </data>
+  <data name="VALIDATION_EMAIL_VALID" xml:space="preserve">
+    <value>Email deve ser valido</value>
+  </data>
   <data name="VALIDATION_NAME_REQUIRED" xml:space="preserve">
     <value>Nome é obrigatório</value>
+  </data>
+  <data name="VALIDATION_PASSWORD_REQUIRED" xml:space="preserve">
+    <value>Senha é obrigatória</value>
   </data>
 </root>

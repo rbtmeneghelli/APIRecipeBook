@@ -61,7 +61,7 @@ namespace RecipeBook.Exception {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Email is required..
+        ///   Looks up a localized string similar to Email is required.
         /// </summary>
         public static string VALIDATION_EMAIL_REQUIRED {
             get {
@@ -70,11 +70,29 @@ namespace RecipeBook.Exception {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Name is required..
+        ///   Looks up a localized string similar to teste.
+        /// </summary>
+        public static string VALIDATION_EMAIL_VALID {
+            get {
+                return ResourceManager.GetString("VALIDATION_EMAIL_VALID", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Name is required.
         /// </summary>
         public static string VALIDATION_NAME_REQUIRED {
             get {
                 return ResourceManager.GetString("VALIDATION_NAME_REQUIRED", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Password is required.
+        /// </summary>
+        public static string VALIDATION_PASSWORD_REQUIRED {
+            get {
+                return ResourceManager.GetString("VALIDATION_PASSWORD_REQUIRED", resourceCulture);
             }
         }
     }

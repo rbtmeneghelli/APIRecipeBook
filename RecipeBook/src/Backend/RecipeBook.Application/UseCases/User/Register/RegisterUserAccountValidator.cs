@@ -16,13 +16,13 @@ public class RegisterUserAccountValidator : AbstractValidator<RequestRegisterUse
         .NotEmpty()
         .WithMessage(ResourceMessagesException.VALIDATION_EMAIL_REQUIRED);
 
-        RuleFor(user => user.Name)
+        RuleFor(user => user.Password)
         .NotEmpty()
-        .WithMessage("A senha não pode ser vazio");
+        .WithMessage(ResourceMessagesException.VALIDATION_PASSWORD_REQUIRED);
 
         When(user => !string.IsNullOrWhiteSpace(user.Email), () =>
         {
-            RuleFor(user => user.Email).EmailAddress().WithMessage("O email deve ser valido");
+            RuleFor(user => user.Email).EmailAddress().WithMessage(ResourceMessagesException.VALIDATION_EMAIL_VALID);
         });
     }
 }

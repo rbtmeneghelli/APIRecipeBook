@@ -118,9 +118,15 @@
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
   <data name="VALIDATION_EMAIL_REQUIRED" xml:space="preserve">
-    <value>Email is required.</value>
+    <value>Email is required</value>
+  </data>
+  <data name="VALIDATION_EMAIL_VALID" xml:space="preserve">
+    <value>teste</value>
   </data>
   <data name="VALIDATION_NAME_REQUIRED" xml:space="preserve">
-    <value>Name is required.</value>
+    <value>Name is required</value>
+  </data>
+  <data name="VALIDATION_PASSWORD_REQUIRED" xml:space="preserve">
+    <value>Password is required</value>
   </data>
 </root>
