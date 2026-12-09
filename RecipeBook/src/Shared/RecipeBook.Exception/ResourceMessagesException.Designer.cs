@@ -61,6 +61,15 @@ namespace RecipeBook.Exception {
         }
         
         /// <summary>
+        ///   Looks up a localized string similar to Unknown Error.
+        /// </summary>
+        public static string UNKNOWNERROR {
+            get {
+                return ResourceManager.GetString("UNKNOWNERROR", resourceCulture);
+            }
+        }
+        
+        /// <summary>
         ///   Looks up a localized string similar to Email is required.
         /// </summary>
         public static string VALIDATION_EMAIL_REQUIRED {

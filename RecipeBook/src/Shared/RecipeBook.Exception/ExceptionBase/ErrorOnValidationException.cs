@@ -8,4 +8,6 @@ public sealed class ErrorOnValidationException : RecipeBookException
     {
         _errors = errorMessages;
     }
+
+    public IEnumerable<string> GetErrorMessages() => _errors;
 }
