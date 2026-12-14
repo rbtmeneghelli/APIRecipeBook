@@ -1,6 +1,10 @@
 using Microsoft.AspNetCore.Localization;
 using Microsoft.Extensions.Options;
 using RecipeBook.API.Filters;
+using RecipeBook.Application;
+using RecipeBook.Domain.Security.PasswordHashing;
+using RecipeBook.Infrastructure;
+using RecipeBook.Infrastructure.Security.PasswordHashing;
 using System.Globalization;
 
 var builder = WebApplication.CreateBuilder(args);
@@ -31,6 +35,8 @@ builder.Services.Configure<RequestLocalizationOptions>(options =>
 
 builder.Services.AddProblemDetails();
 builder.Services.AddExceptionHandler<GlobalExceptionHandler>();
+builder.Services.AddAplication();
+builder.Services.AddIntrastructure();
 
 var app = builder.Build();
 

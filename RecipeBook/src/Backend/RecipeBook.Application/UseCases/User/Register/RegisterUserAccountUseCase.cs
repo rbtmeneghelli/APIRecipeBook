@@ -1,15 +1,24 @@
 ﻿using RecipeBook.Application.UseCases.User.Mapping;
 using RecipeBook.Communication.Requests;
+using RecipeBook.Domain.Security.PasswordHashing;
 using RecipeBook.Exception.ExceptionBase;
 
 namespace RecipeBook.Application.UseCases.User.Register;
 
-public class RegisterUserAccountUseCase
+public sealed class RegisterUserAccountUseCase : IRegisterUserAccountUseCase
 {
+    private readonly IPasswordHasher _passwordHasher;
+
+    public RegisterUserAccountUseCase(IPasswordHasher passwordHasher)
+    {
+        _passwordHasher = passwordHasher;
+    }
+
     public void Execute(RequestRegisterUserAccount request)
     {
         ValidateAndThrowOnFailures(request);
         var user = request.AdaptRequestToEntity();
+        user.Password = _passwordHasher.HashPassword(user.Password);
     }
 
     private void ValidateAndThrowOnFailures(RequestRegisterUserAccount request)

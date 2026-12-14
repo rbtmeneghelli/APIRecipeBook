@@ -6,13 +6,19 @@ namespace RecipeBook.API.Controllers;
 
 [Route("api/[controller]")]
 [ApiController]
-public class UsersController : ControllerBase
+public sealed class UsersController : ControllerBase
 {
+    private readonly IRegisterUserAccountUseCase _registerUserAccountUseCase;
+
+    public UsersController(IRegisterUserAccountUseCase registerUserAccountUseCase)
+    {
+        _registerUserAccountUseCase = registerUserAccountUseCase;
+    }
+
     [HttpPost]
     public async Task<IActionResult> Register([FromBody] RequestRegisterUserAccount request)
     {
-        var useCase = new RegisterUserAccountUseCase();
-        useCase.Execute(request);
+        _registerUserAccountUseCase.Execute(request);
 
         return Created();
     }
